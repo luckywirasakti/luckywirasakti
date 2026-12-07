@@ -84,14 +84,3 @@
   <sub>💛 Open to interesting engineering work & collaborations — <a href="mailto:mail@luckywirasakti.web.id">let's talk</a>.</sub><br/>
   <sub>© 2026 Lucky Wirasakti. Licensed under MIT.</sub>
 </div>
-
-## Local development
-
-Use pnpm with the committed `pnpm-lock.yaml`:
-
-```sh
-pnpm install --frozen-lockfile
-pnpm dev
-```
-
-Before committing or deploying, run `pnpm run check` to lint, run tests, and build the production app. The contact form opens a draft in the visitor's email app; it also supports copying the message, with PGP encryption enabled by default.
